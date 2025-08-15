@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+         <form >
+    <label for="nome">
+        Nome
+    </label>
+    <input type="text"  id="nome" maxlength="255" placeholder="Digite seu nome" autofocus required name="nomePessoa">
+     
+    <br>
+    
+    <label for="estados"> 
+        Estados visitados:
+     </label>
+   
+    <ul>
+        <li>
+                 <input type="checkbox" id="sp" name="estados" value="sp">
+                 <label for="sp"> São Paulo</label>
+        </li>
+        
+        <li>
+            <input type="checkbox" id="rj" name="estados" value="rj">
+            <label for="rj"> Rio de Janeiro</label>
+        </li>
+   
+        <li>
+            <input type="checkbox" id="sc" name="estados" value="sc">
+            <label for="sc"> Santa Catarina</label>
+        </li>
+    </ul>
+    
+    <br>
+   
+    <label for="civil"> 
+        Estado civil
+    </label>
+   
+    <br>
+    
+    <input type="radio" id="solteiro" name="civil" value="solteiro">
+            <label for="solteiro"> Solteiro(a)</label>
+          
+            <br>
+            
+            <input type="radio" id="casado" name="civil" value="casado" >
+            <label for="casado"> Casado(a)</label>
+            
+            <br>
+            <input type="radio" id="viuvo" name="civil" value="viuvo" >
+            <label for="viuvo"> Viuvo(a)</label>
+            
+            <br>
+            <br>
+            
+        <label for="mensagem">Mensagem:</label>
+       <br>
+        <textarea name="mensagem" id="mensagem" rows="4" cols="50"></textarea>
+
+        <br>
+        <br>
+
+            <label for="escolaridade">
+                Grau escolar:
+            </label>
+            <select name="escolaridade" id="escolaridade">
+                <option value="">Selecione</option>
+                <option value="fundamental">Fundamental</option>
+                <option value="medio">Ensino Médio</option>
+                <option value="superior" selected>Superior</option>
+            </select>
+         
+            <br>
+            <button type="submit">Enviar</button>
+          
+        
+        </form>
+
+</body>
+</html>
